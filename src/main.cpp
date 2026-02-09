@@ -13,9 +13,9 @@
  * Relay 2 -> GPIO 4
  */
 
-#define BLYNK_TEMPLATE_ID "TMPL68FafJ2Th"  // Replace with your Template ID
-#define BLYNK_TEMPLATE_NAME "roller gate"  // Replace with your template name
-#define BLYNK_AUTH_TOKEN "M9Bo4w9rZJEEkaC9-kEJ7iFG1VxCWKnl"  // Replace with your Auth Token
+#define BLYNK_TEMPLATE_ID "TMPL*******"  // Replace with your Template ID
+#define BLYNK_TEMPLATE_NAME "TEMPLATE NAME"  // Replace with your template name
+#define BLYNK_AUTH_TOKEN "AUTH TOKEN"  // Replace with your Auth Token
 
 // Comment this out to disable prints and save space
 #define BLYNK_PRINT Serial
