@@ -24,8 +24,8 @@
 #include <BlynkSimpleEsp32.h>
 
 // WiFi credentials
-char ssid[] = "Kottawa wifi";
-char pass[] = "k200034704785";
+char ssid[] = "YOUR_WIFI_NAME";
+char pass[] = "YOUR_WIFI_PASSWORD";
 
 // Auth Token from Blynk
 char auth[] = BLYNK_AUTH_TOKEN;
