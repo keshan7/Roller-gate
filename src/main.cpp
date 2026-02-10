@@ -34,8 +34,6 @@ char auth[] = BLYNK_AUTH_TOKEN;
 const int relay1Pin = 5;  // GPIO5 - Connected to Blynk Virtual Pin V0
 const int relay2Pin = 4;  // GPIO4 - Connected to Blynk Virtual Pin V1
 
-// Timer for sending data to Blynk
-BlynkTimer timer;
 
 // Function to control relay 1 (handles active LOW logic)
 void setRelay1(bool state) {
@@ -125,9 +123,6 @@ void setup() {
   Serial.print("Connecting to Blynk...");
   Blynk.begin(auth, ssid, pass);
   
-  // Setup a timer to send relay status every 5 seconds (optional)
-  timer.setInterval(5000L, sendRelayStatus);
-  
   Serial.println("\n✓ Setup Complete!");
   Serial.println("========================================");
   Serial.println("Open Blynk app to control relays");
@@ -141,5 +136,4 @@ void setup() {
 
 void loop() {
   Blynk.run();
-  timer.run();
 }
